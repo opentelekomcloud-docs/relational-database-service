@@ -10,7 +10,8 @@ You can apply for a private domain name and connect to your RDS DB instance thro
 Constraints
 -----------
 
-After a private domain name is generated, changing the floating IP address will interrupt database connections. Exercise caution when performing this operation.
+-  After a private domain name is generated, changing the floating IP address will interrupt database connections. Exercise caution when performing this operation.
+-  Changing the private domain name does not affect existing database connections, but will prevent new connections from being established. Change the address your application uses to access the instance. The new private domain name is applied about 5 minutes after the change.
 
 Applying for a Private Domain Name
 ----------------------------------

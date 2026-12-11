@@ -21,7 +21,7 @@ Procedure
 
    .. note::
 
-      For RDS for SQL Server 2022 Enterprise Edition, 2022 Standard Edition, 2019 Enterprise Edition, 2019 Standard Edition, 2017 Enterprise Edition, and 2017 Standard Edition, the port number can be set to 1433 (default) or 2100 to 9500 (excluding 5050, 5353, 5355, 5985, and 5986).
+      For RDS for SQL Server 2025 Enterprise Edition, 2025 Standard Edition, 2022 Enterprise Edition, 2022 Standard Edition, 2019 Enterprise Edition, 2019 Standard Edition, 2017 Enterprise Edition, and 2017 Standard Edition, the port number can be set to 1433 (default) or 2100 to 9500 (excluding 5050, 5353, 5355, 5985, and 5986).
 
    -  In the displayed dialog box, enter a new port and click **Yes**.
 

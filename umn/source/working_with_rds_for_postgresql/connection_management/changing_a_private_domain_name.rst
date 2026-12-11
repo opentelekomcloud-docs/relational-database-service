@@ -7,6 +7,11 @@ Changing a Private Domain Name
 
 You can change the private domain name of your DB instance and connect to the instance using the new domain name.
 
+Constraints
+-----------
+
+Changing the private domain name does not affect existing database connections, but will prevent new connections from being established. Change the address your application uses to access the instance. The new private domain name is applied about 5 minutes after the change.
+
 Procedure
 ---------
 

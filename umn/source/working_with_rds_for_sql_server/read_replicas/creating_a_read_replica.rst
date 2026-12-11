@@ -16,7 +16,7 @@ After a DB instance has been created, you can create read replicas for it.
 
    A maximum of five read replicas can be created for a primary DB instance.
 
-   Only RDS for SQL Server 2022 Enterprise Edition, 2019 Enterprise Edition and 2017 Enterprise Edition support read replicas.
+   Only RDS for SQL Server 2025 Enterprise Edition, 2022 Enterprise Edition, 2019 Enterprise Edition and 2017 Enterprise Edition support read replicas.
 
 Procedure
 ---------

@@ -49,10 +49,22 @@ Procedure
                |                                   | 2019 Standard Edition             |
                |                                   |                                   |
                |                                   | 2019 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2022 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
                | 2017 Enterprise Edition           | 2017 Enterprise Edition           |
                |                                   |                                   |
                |                                   | 2019 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
                | 2019 Standard Edition             | 2019 Standard Edition             |
                |                                   |                                   |
@@ -61,20 +73,40 @@ Procedure
                |                                   | 2022 Standard Edition             |
                |                                   |                                   |
                |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
                | 2019 Enterprise Edition           | 2019 Standard Edition             |
                |                                   |                                   |
                |                                   | 2019 Enterprise Edition           |
                |                                   |                                   |
                |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
                | 2022 Standard Edition             | 2022 Standard Edition             |
                |                                   |                                   |
                |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
                | 2022 Enterprise Edition           | 2022 Standard Edition             |
                |                                   |                                   |
                |                                   | 2022 Enterprise Edition           |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
+               +-----------------------------------+-----------------------------------+
+               | 2025 Standard Edition             | 2025 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
+               +-----------------------------------+-----------------------------------+
+               | 2025 Enterprise Edition           | 2025 Standard Edition             |
+               |                                   |                                   |
+               |                                   | 2025 Enterprise Edition           |
                +-----------------------------------+-----------------------------------+
 
          -  Storage space of the new DB instance is the same as that of the original DB instance by default and the new instance must be at least as large as the original DB instance.
