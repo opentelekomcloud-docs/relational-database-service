@@ -12,7 +12,7 @@ You can restore from automated backups to a specified point in time.
 
 RDS for MySQL supports restoration to a new, the original, or an existing DB instance.
 
-When you enter the time point that you want to restore the DB instance to, RDS downloads the most recent full backup file from OBS to the DB instance. Then, incremental backups are also restored to the specified point in time on the DB instance. Data is restored at an average speed of 30 MB/s.
+When you enter the time point that you want to restore the DB instance to, RDS downloads the most recent full backup file from OBS to the DB instance. Then, incremental backups are also restored to the specified point in time on the DB instance. Data is restored at an average speed of 80 MB/s.
 
 Restoring a DB Instance
 -----------------------

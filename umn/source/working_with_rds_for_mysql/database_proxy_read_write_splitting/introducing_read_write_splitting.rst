@@ -9,6 +9,13 @@ Read/write splitting enables read and write requests to be automatically routed 
 
 Proxy load balancing balances requests among multiple read replicas using a load-based scheduling policy. To enable proxy load balancing, contact customer service to apply for the required permissions.
 
+Supported Versions
+------------------
+
+-  MySQL 5.6: 5.6.51.7 or later
+-  MySQL 5.7: 5.7.37.2 or later
+-  MySQL 8.0: all minor versions
+
 Constraints
 -----------
 

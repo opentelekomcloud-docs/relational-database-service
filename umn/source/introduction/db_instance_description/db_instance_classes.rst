@@ -144,7 +144,7 @@ RDS for PostgreSQL Instance Classes
 RDS for SQL Server Instance Classes
 -----------------------------------
 
-Only DB instances running Microsoft SQL Server 2022 EE, 2019 EE, 2017 EE support the creation of read replicas. Microsoft SQL Server 2022 EE, 2019 EE, 2017 EE does not support the creation of single DB instances.
+Only DB instances running Microsoft SQL Server 2025 EE, 2022 EE, 2019 EE, 2017 EE support the creation of read replicas. Microsoft SQL Server 2025 EE, 2022 EE, 2019 EE, 2017 EE does not support the creation of single DB instances.
 
 .. table:: **Table 4** DB instance classes
 

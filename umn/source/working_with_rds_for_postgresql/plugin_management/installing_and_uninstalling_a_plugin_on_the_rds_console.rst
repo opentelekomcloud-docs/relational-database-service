@@ -21,9 +21,9 @@ Precautions
 -----------
 
 -  plpgsql is a built-in plugin and cannot be uninstalled.
--  Logical replication plugins, such as decoderbufs and wal2json, can be used as-is. There is no installation required.
+-  Logical replication plugins, such as decoderbufs (available only in RDS for PostgreSQL 11 to 14) and wal2json (available only in RDS for PostgreSQL 11 and later versions), can be directly used without installation.
 -  Some plugins depend on the **shared_preload_libraries** parameter. They can be installed only after related libraries are loaded.
--  pg_cron is only available to RDS for PostgreSQL 12 (12.11.0 and later), 13, and 14. Before using this plugin, change the value of **cron.database_name** to the name of the database this plugin is used for (only one database is supported), and change the value of **cron.use_background_workers** to **on**.
+-  pg_cron is only available to RDS for PostgreSQL 12 (12.11.0 and later), 13, and later versions. Before using this plugin, change the value of **cron.database_name** to the name of the database this plugin is used for (only one database is supported), and change the value of **cron.use_background_workers** to **on**.
 -  pltcl is not supported for RDS for PostgreSQL 13.2. To use this plugin, upgrade your instance to the latest minor version.
 -  Installing or uninstalling some plugins will cause their dependent plugins and tables to be installed or uninstalled synchronously. For example, when you install or uninstall postgis, postgis_sfcgal will be installed or uninstalled at the same time.
 

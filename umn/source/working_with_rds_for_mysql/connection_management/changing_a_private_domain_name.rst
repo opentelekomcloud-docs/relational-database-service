@@ -10,7 +10,7 @@ You can connect to RDS DB instances through private domain names.
 Constraints
 -----------
 
--  Changing the private domain name will interrupt your database connection. To reconnect to the instance, change the connection address of your applications. The new private domain name is applied to the instance about 5 minutes after the change.
+-  Changing the private domain name does not affect existing database connections, but will prevent new connections from being established. Change the address your application uses to access the instance. The new private domain name is applied about 5 minutes after the change.
 -  If your DB instance is connected through a private domain name, changing its floating IP address does not interrupt services.
 
 Procedure

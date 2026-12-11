@@ -22,6 +22,7 @@ Only the versions listed below support SQL audit.
 -  RDS for MySQL 5.6: 5.6.43 and later
 -  RDS for MySQL 5.7: 5.7.23 and later
 -  RDS for MySQL 8.0: 8.0.x and later
+-  RDS for MySQL 8.4: 8.4.7 and later
 
 Procedure
 ---------

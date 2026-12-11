@@ -14,6 +14,7 @@ Backups and Restorations
 -  :ref:`Restoring from Backup Files to DB Instances <rds_08_0007>`
 -  :ref:`Restoring from Backup Files to a Self-Built MySQL Database <rds_08_0044>`
 -  :ref:`Restoring a DB Instance to a Point in Time <rds_08_0008>`
+-  :ref:`Restoring Databases/Tables to a Point in Time <rds_05_0036>`
 -  :ref:`Replicating a Backup <rds_08_0009>`
 -  :ref:`Deleting a Manual Backup <rds_08_0010>`
 
@@ -30,5 +31,6 @@ Backups and Restorations
    restoring_from_backup_files_to_db_instances
    restoring_from_backup_files_to_a_self-built_mysql_database
    restoring_a_db_instance_to_a_point_in_time
+   restoring_databases_tables_to_a_point_in_time
    replicating_a_backup
    deleting_a_manual_backup
